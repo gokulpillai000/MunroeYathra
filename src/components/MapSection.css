@@ -1,0 +1,114 @@
+.map-section {
+  background-color: var(--bg-light);
+  border-top: 1px solid rgba(27, 67, 50, 0.05);
+}
+
+.map-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 4rem;
+  align-items: center;
+  margin-top: 3.5rem;
+}
+
+.direction-details {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.location-pin {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  background-color: var(--bg-card);
+  padding: 1.5rem;
+  border-radius: var(--border-radius);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+  border: 1px solid rgba(27, 67, 50, 0.05);
+}
+
+.pin-icon {
+  color: var(--secondary);
+  margin-top: 3px;
+}
+
+.location-pin h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.25rem;
+}
+
+.location-pin p {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+.travel-modes {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.travel-mode-card {
+  display: flex;
+  gap: 1.25rem;
+  align-items: flex-start;
+  background-color: var(--bg-card);
+  padding: 1.25rem;
+  border-radius: var(--border-radius);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+  border: 1px solid rgba(27, 67, 50, 0.05);
+  transition: var(--transition-smooth);
+}
+
+.travel-mode-card:hover {
+  border-color: rgba(10, 147, 150, 0.2);
+}
+
+.mode-icon-wrapper {
+  background-color: rgba(10, 147, 150, 0.08);
+  color: var(--secondary);
+  width: 44px;
+  height: 44px;
+  border-radius: var(--border-radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.mode-text h4 {
+  font-size: 1.05rem;
+  color: var(--primary);
+  margin-bottom: 0.35rem;
+}
+
+.mode-text p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.map-iframe-container {
+  height: 450px;
+  border-radius: var(--border-radius-lg);
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(27, 67, 50, 0.08);
+  border: 1px solid rgba(27, 67, 50, 0.05);
+}
+
+@media (max-width: 1024px) {
+  .map-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+  .map-iframe-container {
+    height: 380px;
+  }
+}
+
+@media (max-width: 480px) {
+  .map-iframe-container {
+    height: 300px;
+  }
+}

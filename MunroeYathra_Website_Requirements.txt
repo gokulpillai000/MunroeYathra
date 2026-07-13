@@ -1,0 +1,38 @@
+MunroeYathra Website Requirements Document
+Project Name: MunroeYathraPurpose: Design and develop a modern, responsive tourism website for Munroe Island that showcases experiences and converts visitors into customers.
+1. Business Requirements
+Target audience: Domestic & international tourists, families, couples, solo travelers, backpackers, corporate groups.
+Goals: Increase bookings, inquiries, trust, and search visibility.
+2. Functional Requirements
+Home page with hero section, featured packages, activities, gallery, testimonials, FAQs, contact, map.
+Packages page with cards showing image, duration, price, highlights, inclusions, booking button.
+Package details page with itinerary, gallery, reviews, safety, cancellation policy.
+Booking form: Name, Phone, Email, Country, Date, Adults, Children, Package, Special Requests.
+Gallery with photos/videos, categories, lightbox, lazy loading.
+About, Activities, Reviews, Contact, Blog pages.
+3. Admin Panel
+Manage packages, bookings, gallery, blogs, reviews, FAQs, homepage banners, pricing.
+Dashboard showing bookings, visitors, inquiries, and revenue.
+4. Non-Functional Requirements
+Responsive design, fast loading (<2s), SEO-friendly, HTTPS, accessible, scalable.
+5. UI/UX Requirements
+Nature-inspired modern design using green, blue, white, and beige colors.
+Smooth animations, intuitive navigation, mobile-first layout.
+6. Technology Stack
+Frontend: React, Vite, TypeScript, Tailwind CSS, Framer Motion.
+Backend: Node.js, Express.js.
+Database: PostgreSQL with Prisma ORM.
+Authentication: JWT.
+Storage: Cloudinary.
+Payments: Razorpay, Stripe.
+Deployment: Vercel + Railway/Render + Neon PostgreSQL.
+7. SEO & Performance
+Meta tags, structured data, XML sitemap, robots.txt, optimized images, lazy loading, CDN, Lighthouse score >90.
+8. Security
+HTTPS, input validation, rate limiting, XSS/SQL injection protection, secure secrets, backups.
+9. Integrations
+WhatsApp Business, Google Maps, Google Analytics, Google Search Console, Google Reviews, email notifications.
+10. Future Enhancements
+Multi-language support, AI itinerary planner, weather, live availability, coupons, loyalty program, user accounts, live chat.
+11. Sitemap
+Home, About, Packages, Activities, Gallery, Blog, Reviews, FAQs, Contact, Book Now.
