@@ -15,26 +15,41 @@ global.IntersectionObserver = vi.fn().mockImplementation(() => ({
 // Mock framer-motion using React.createElement to avoid JSX parse errors in .js files
 vi.mock('framer-motion', () => ({
   motion: {
-    div: ({ children, ...props }) => {
+    div: ({ children, style, ...props }) => {
       const { initial, animate, exit, transition, whileInView, viewport, ...rest } = props;
-      return React.createElement('div', rest, children);
+      return React.createElement('div', { ...rest, style }, children);
     },
-    span: ({ children, ...props }) => {
+    span: ({ children, style, ...props }) => {
       const { initial, animate, exit, transition, whileInView, viewport, ...rest } = props;
-      return React.createElement('span', rest, children);
+      return React.createElement('span', { ...rest, style }, children);
     },
-    h1: ({ children, ...props }) => {
+    h1: ({ children, style, ...props }) => {
       const { initial, animate, exit, transition, whileInView, viewport, ...rest } = props;
-      return React.createElement('h1', rest, children);
+      return React.createElement('h1', { ...rest, style }, children);
     },
-    p: ({ children, ...props }) => {
+    p: ({ children, style, ...props }) => {
       const { initial, animate, exit, transition, whileInView, viewport, ...rest } = props;
-      return React.createElement('p', rest, children);
+      return React.createElement('p', { ...rest, style }, children);
     },
-    section: ({ children, ...props }) => {
+    section: ({ children, style, ...props }) => {
       const { initial, animate, exit, transition, whileInView, viewport, ...rest } = props;
-      return React.createElement('section', rest, children);
+      return React.createElement('section', { ...rest, style }, children);
     }
   },
-  AnimatePresence: ({ children }) => children
+  AnimatePresence: ({ children }) => children,
+  useScroll: () => ({
+    scrollYProgress: {
+      get: () => 0,
+      onChange: () => () => {},
+      on: () => () => {},
+      clearListeners: () => {}
+    }
+  }),
+  useTransform: (value, range, output) => {
+    return {
+      get: () => output[0],
+      onChange: () => () => {},
+      on: () => () => {}
+    };
+  }
 }));

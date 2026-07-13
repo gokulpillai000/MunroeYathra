@@ -11,8 +11,13 @@ describe('Hero Component', () => {
       </MemoryRouter>
     );
 
+    expect(screen.getByTestId('hero-section')).toBeInTheDocument();
+    expect(screen.getByTestId('hero-sticky-wrapper')).toBeInTheDocument();
+    expect(screen.getByTestId('hero-image-card')).toBeInTheDocument();
+
     expect(screen.getByText('Welcome to Paradise')).toBeInTheDocument();
-    expect(screen.getByText(/Explore the Hidden Backwaters of/)).toBeInTheDocument();
+    expect(screen.getByText('Explore the Hidden')).toBeInTheDocument();
+    expect(screen.getByText(/Backwaters of/)).toBeInTheDocument();
     expect(screen.getByText('Munroe Island')).toBeInTheDocument();
     expect(screen.getByText(/Glide through narrow mangrove arches/)).toBeInTheDocument();
 
